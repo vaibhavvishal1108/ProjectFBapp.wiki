@@ -1,3 +1,6 @@
 Proposal for Project2
 
 Our application will serve as a detector for content to be safe for social networking. Basically, our application will let the user know if the image uploaded on social networking site is safe for any kind of viewers or not. When an image will be parsed to Google computer Vision API, it will provide labels on an image scoring on violence, spoof, adult, racy and medical. Based on these scores, our application will help the user determine if that image should be used on social media or if the content (image) is not good enough to be used on social media. This can save users from using explicit content on social media and avoid from being trolled and abused by another users in any way possible.
+
+
+![Blank diagram](https://user-images.githubusercontent.com/50223742/97648375-ce217f00-1a11-11eb-815f-b908d4ac2cf2.jpeg)
