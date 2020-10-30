@@ -5,4 +5,4 @@ Our application will serve as a detector for content to be safe for social netwo
 Below is a mock-up / system diagram for our project, which explains the workflow of whole project and how each system functions accordingly 
 
 
-![Blank diagram (1)](https://user-images.githubusercontent.com/50223742/97648849-0bd2d780-1a13-11eb-9956-4e0230e3b618.jpeg)
+![Blank diagram (2)](https://user-images.githubusercontent.com/50223742/97648902-31f87780-1a13-11eb-9340-757f7dff562b.jpeg)
